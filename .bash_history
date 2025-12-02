@@ -1170,3 +1170,98 @@ git push
 nano petrenko.esmira/P3/main.cpp
 git status
 git push
+ls
+ssh-keygen -t ed25519 -C "esmira3942@gmail.com"
+ls -lah ~
+ls -lan ~/.ssh/
+cat ~/.ssh/id_ed25519.pub
+git log --oneline --graph --decorate --all
+git remote add aip_pract git@github.com:MisssNothing/aip_pract.git
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+.git
+sudo apt install git
+git remote add aip_pract git@github.com:MisssNothing/aip_pract.git
+.git
+ls
+git remote add aip_pract git@github.com:MisssNothing/aip_pract.git
+git status
+git init
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+git remote add aip_pract git@github.com:MisssNothing/aip_pract.git
+ls
+git remote
+git remote get-url aip_pract
+git branch
+git push
+git push --set-upstream origin master
+git push --set-upstream aip_pract master
+git remote
+git remote get-url origin
+git branch
+git push --set-upstream origin master
+git push
+git push --set-upstream origin master
+git push --set-upstream origin
+push.autoSetupRemote
+git push --set-upstream origin master
+git branch
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+git push -u origin main
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+git init
+git commit -m "first commit"
+ls
+git remote get-url origin
+git remote
+git branch -M main
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+git push -u origin main
+ls
+git branch
+echo "# aip_pract" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:MisssNothing/aip_pract.git
+git push -u origin main
+ls
+cat < README.md
+git push
+nano README.md
+rm -r README.md
+ls
+git push
+git commit -m "second commit"
+git add
+git push
+git add .
+git push
+ls
+git fetch
+git commit -a
+git push
+ls
+git fetch origin
+git fetch --all
+git pull
+git branch
+git remote
+git remote remove aip_pract
+git remote
+git branch
+git push
+git commit -a
+git fetch --all
+git add .
+git push
+ls
+git pull
+git fetch --all
+git add .
+git pull
+ls
+git commit
+git commit -m 
+git commit -m "second"
+git push
